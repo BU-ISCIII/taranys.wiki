@@ -4,4 +4,5 @@
 - [[Allele Calling]]
   - [[Output files]]
 - [[Analyze Schema]]
-- [[Compare Schemas]]
+  - [[Understanding the output files]]
+- [[Compare Schema]]
