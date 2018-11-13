@@ -1,3 +1,4 @@
+- [[Introduction]]
 - [[Installation and dependencies]]
 - [[Usage]]
 - [[Allele Calling]]
