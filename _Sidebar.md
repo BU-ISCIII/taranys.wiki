@@ -1,5 +1,6 @@
 - [[Installation and dependencies]]
 - [[Usage]]
 - [[Allele Calling]]
+  - [[Output files]]
 - [[Analyze Schema]]
 - [[Compare Schemas]]
