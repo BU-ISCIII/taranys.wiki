@@ -1,4 +1,13 @@
 The scope of alele calling in taranis is to collect as much information as possible from the sample files and the schema. 
+* deletions.tsv
+* inferred_alleles.tsv
+* insertions.tsv
+* matching_contings.tsv
+* paralog.tsv
+* plot.tsv
+* result.tsv
+* snp.tsv
+* summary_result.tsv
 
 For that reason, when taranis is executed, it will create a big number of files, grouped in 3 main different folders.
 * raw_info
