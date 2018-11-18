@@ -7,7 +7,7 @@ Core Name | Sample Name | Allele Number | Position | Mutation Schema/Sample
 --------- | ----------- | ------------- | -------- | ----------------------:
 
 Codon Schema/Sample | Protein Schema/Sample | Missense/Synonymous  
-------------------- | --------------------- | ------------------- : 
+------------------- | --------------------- | -------------------: 
 
 Annotation Schema/Sample 
 ------------------------:
