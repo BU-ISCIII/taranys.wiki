@@ -1,4 +1,4 @@
-##SNP File
+## SNP File (snp.tsv)
 Taranis provides SNP information for each core gene that made exact match or inferred a new allele (INF) inside the snp.tsv file.
 It is a tab separation file containing the following columns:
 
