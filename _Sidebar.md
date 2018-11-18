@@ -3,6 +3,7 @@
 - [[Usage]]
 - [[Allele Calling]]
   - [[Output files]]
+    - [[SNP output file]]
 - [[Analyze Schema]]
   - [[Understanding the output files]]
 - [[Compare Schema]]
