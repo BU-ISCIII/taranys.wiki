@@ -6,8 +6,12 @@ It is a tab separation file containing the following columns:
 Core Name | Sample Name | Allele Number | Position | Mutation Schema/Sample
 --------- | ----------- | ------------- | -------- | ----------------------:
 
-Codon Schema/Sample | Protein Schema/Sample | Missense/Synonymous | Annotation Schema/Sample
-------------------- | --------------------- | ------------------- | ------------------------:
+Codon Schema/Sample | Protein Schema/Sample | Missense/Synonymous  
+------------------- | --------------------- | ------------------- : 
+
+Annotation Schema/Sample 
+------------------------:
+
 
 ### Missense/Synonymous column
 A **synonymous** substitution (often called a silent substitution though they are not always silent) is the evolutionary substitution of one base for another in an exon of a gene coding for a protein, such that the produced amino acid sequence is not modified.
