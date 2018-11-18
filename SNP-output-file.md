@@ -1,34 +1,13 @@
 ##SNP File
 Taranis provides SNP information for each core gene that made exact match or inferred a new allele (INF) inside the snp.tsv file.
 It is a tab separation file containing the following columns:
-* Core Name
-* Sample Name
-* Allele Number
-* Position
-* Mutation Schema/Sample
-* Codon Schema/Sample
-* Protein Schema/Sample
+
 
 Core Name | Sample Name | Allele Number | Position | Mutation Schema/Sample
 --------- | ----------- | ------------- | -------- | ----------------------:
 
 Codon Schema/Sample | Protein Schema/Sample | Missense/Synonymous | Annotation Schema/Sample
 ------------------- | --------------------- | ------------------- | ------------------------:
-
-* Codon Schema/Sample
-* Protein Schema/Sample
-
-
-```javascript
-// All the code you will ever need
-var hw = "Hello World!"
-alert(hw);
-```
-
-My math is so rusty that I barely remember the _quadratic equation_:
-
-$-b \pm \sqrt{b^2 - 4ac} \over 2a$
-
 
 ### Missense/Synonymous column
 A **synonymous** substitution (often called a silent substitution though they are not always silent) is the evolutionary substitution of one base for another in an exon of a gene coding for a protein, such that the produced amino acid sequence is not modified.
