@@ -42,14 +42,7 @@ lmo0359	  | RA-L2073    | schema    | MLYTMKDLLA
 
 The file has the "txt" extension to be opened by a text editor to keep the alignment matching.
 
-
-* Sample Name 
-format of this 
-
-contains the information fetched from fasta files without doing any kind of grouping. Because of the big number of the files that are generated they are divided into subfolders. 
-This folder could be used to investigate deeply for a specific core gene/allele.
-The summary folder on the contrary will summarize the same related information to have an overall information about the schema.
-The graphic folder will have statistics graphics about the schema.
+The graphic folder will have statistics graphics about the allele calling.
 
 Under the output folder the following directory structure will be created:
 * deletions.tsv
