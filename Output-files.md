@@ -3,7 +3,13 @@ The scope of allele calling feature in taranis is to collect as much information
 For that reason, when taranis is executed, it will create a big number of files, grouped in 3 main different folders.
 ![Allele calling folder structure](https://github.com/BU-ISCIII/taranis/blob/develop/img/allele_calling_folder.png)
 
-The **raw_info** folder contains the information fetched from fasta files without doing any kind of grouping. Because of the big number of the files that are generated they are divided into subfolders. 
+The **alignments** folder groups the matching alignments files. A matching alignment file is generated each time that blastn is executed for a core gene against the sample file and the result is neither exact match nor locus not found (LNF). The file follow this convention to facilitate its identification; match_alignment_<core_gene_name>_<sample-file_name>_paired_assembly.txt.
+Each file contains the heading : 
+|Sample Name | Core Gene | Alignment | Sequence |
+|----------- | --------- | --------- | -------- @
+format of this 
+
+contains the information fetched from fasta files without doing any kind of grouping. Because of the big number of the files that are generated they are divided into subfolders. 
 This folder could be used to investigate deeply for a specific core gene/allele.
 The summary folder on the contrary will summarize the same related information to have an overall information about the schema.
 The graphic folder will have statistics graphics about the schema.
