@@ -3,7 +3,7 @@
 - [[Usage]]
 - [[Allele Calling]]
   - [[Output files]]
-    - [[Deletion file]]
+    - [[Deletions file]]
     - [[Insertions]]
     - [[Matching contigs]]
     - [[Inferred new alleles]]
