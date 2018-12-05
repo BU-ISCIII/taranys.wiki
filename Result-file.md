@@ -17,5 +17,8 @@ Sample Name | lmo0001 | lmo0002              | lmo0005 | lmo0023
 RA-L24534   |   134   | ASM_DELETE_lmo0002_0 | LNF     | PLOT 
 RA-L26489   |  2      | INF_lmo0002_0        |  75     |  3
 
+This output file can be uploaded into [phyloviz ](https://online.phyloviz.net/index) using the upload data frame option. The application will display the minimun spaning tree.
+ 
+Tutorial of this tool can be found on [phyloviz tutorial](http://www.phyloviz.net/wiki/tutorial/)
  
 
