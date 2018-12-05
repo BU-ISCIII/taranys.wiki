@@ -23,11 +23,13 @@ Sample Name | Contig | Core Gene | Start | Stop | Direction | Codification
 **Codification** shows the code result of the matching. The possible values can be:
 
 * EXACT when it is an exact match was found.
-* INF
-* ALM_DELETE
-* ALM_INSERT
-* ASM_DELETE
-* ASM_INSERT
-* PLOT
-* ERROR
+* INF for a new inferred allele
+* ALM_DELETE when there was a deletion and the new protein is longer that in the schema.  
+* ALM_INSERT when there was a insertion and the new protein is longer that in the schema.
+* ASM_DELETE when there was a deletion and the new protein is shorter that in the schema.
+* ASM_INSERT when there was a insertion and the new protein is shorter that in the schema.
+* PLOT when the matching stops because it reaches the start of the end of the contig.
+* LNF when the locus was not found in the sample.
+* ERROR It is an exceptional case that is showed when not stop codon is found when finding the new generated protein because of a insertion/deletion.
+
 
