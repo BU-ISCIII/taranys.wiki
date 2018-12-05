@@ -8,3 +8,14 @@ It is a tabulate separated file with this heading.
 Sample Name | lmo0001 | lmo0002 | ....
 ----------- | ------- | ------- | ---:
 
+For detailed information about the coding values in the result file see the [Alleld calling description](https://github.com/BU-ISCIII/taranis/wiki/Allele-Calling)
+
+An example of this file .
+
+Sample Name | lmo0001 | lmo0002              | lmo0005 | lmo0023
+----------- | ------- | -------------------- | ------- | ------:
+RA-L24534   |   134   | ASM_DELETE_lmo0002_0 | LNF     | PLOT 
+RA-L26489   |  2      | INF_lmo0002_0        |  75     |  3
+
+ 
+
