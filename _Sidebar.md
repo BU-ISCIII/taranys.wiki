@@ -9,6 +9,7 @@
     - [[Inferred new alleles]]
     - [[Paralogs file]]
     - [[Plot file ]]
+    - [[Result file]]
     - [[SNP output file]]
 - [[Analyze Schema]]
   - [[Understanding the output files]]
