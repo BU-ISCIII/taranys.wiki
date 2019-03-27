@@ -11,6 +11,7 @@
     - [[Plot file ]]
     - [[Result file]]
     - [[SNP output file]]
+- [[Dendogram visualization]]
 - [[Analyze Schema]]
   - [[Understanding the output files]]
 - [[Compare Schema]]
