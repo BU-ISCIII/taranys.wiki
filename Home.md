@@ -8,6 +8,6 @@ From WGS data, there are two main methodologies to obtain interpretable informat
 
 Taranis uses mainly the wgMLST, where samples are analyzed to identify which allele matches for each gene defined in the cgMSLT schema.
 
-Taranis does not create a template report for the analysis but it creates a lot of information, classified in different files, to be analyzed by bio-informatics.  
+Taranis does not create any template report for the analysis, but it creates a lot of information, classified in different files, to be analyzed by bio-informatics.  
 
 
