@@ -10,6 +10,5 @@ Based on this checking the core gene is classified as one as the following possi
 * NIPH
 * PLOT
 
-See the figure below 
-![Allele calling algorithm](https://github.com/BU-ISCIII/taranis/blob/develop/img/taranis_diagram_identify_alleles.jpg)
-
+See the figure below
+![Allele calling algorithm](https://github.com/BU-ISCIII/taranis/img/taranis_diagram_identify_alleles.jpg)
