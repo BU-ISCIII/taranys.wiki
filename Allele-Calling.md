@@ -11,4 +11,4 @@ Based on this checking the core gene is classified as one as the following possi
 * PLOT
 
 See the figure below
-![Allele calling algorithm](https://github.com/BU-ISCIII/taranis/img/taranis_diagram_identify_alleles.jpg)
+<img src="https://github.com/BU-ISCIII/taranis/blob/master/img/taranis_diagram_identify_alleles.jpg" width="50%"/>
