@@ -2,15 +2,13 @@
 The allele calling feature in Taranis allows to identify the allele number defined in the cgMLST schema, for each sample FASTA file.
 
 Based on this checking the core gene can be classified in any of the following possibilities:
-* Exact Match
 * ASM
 * ALM
-*
+* Exact Match
 * INF
 * LNF
 * NIPH
 * PLOT
-
 
 The figure below describe the algorithm used to classify each gene from the cgMSLT schema.
 
@@ -30,4 +28,17 @@ If we only found one match (remember this match was with 100% identity and 100% 
 If we get that two or more gene sequence is repeated in the sample we will mark this gene as **NIPH**.
 
 If on contrary only one match is found then we mark this gene as **Exact Match** and we will add the allele number that match in the core gene schema.
+
+ Going back to our first match (100% identity, 100% alignment) in case that there no match is found, we are going to less restricted by decreasing the identify to 90% and the alignment to 80%.
+
+ Now we could get that there is not match, in that case we mark it as **LNF**.
+
+ If a match is found then we are trying to identify if the allele found could be handled as a new inferred one.
+
+ To know if we can mark as inferred we need to talk about the *"allele variability"*.
+
+ When getting a gene from the schema we could find that not all the alleles has the same sequence length. We could find that it has per example a length of;  90, 100 or 120 nucleotides. For this example the variability will be 90, 100, 120. If the length of the match is one of above then it will mark as **INF** and it will be assigned a number.
+
+ The number and the sequence is stored to check if for any other sample has the same sequence. If it is the same it will assigned the same number, if not the number will be stepped to show that they are not the same.
+
  
