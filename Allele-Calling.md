@@ -41,4 +41,4 @@ If on contrary only one match is found then we mark this gene as **Exact Match**
 
  The number and the sequence is stored to check if for any other sample has the same sequence. If it is the same it will assigned the same number, if not the number will be stepped to show that they are not the same.
 
- 
+ In some situations we could get that the sequence matched is not the 100% identify and 100% alignment, because some nucleotides where not assemblies and they are at beginning or end the contig sample. We will mark then as **PLOT** . This can be happened because a bad quality of the samples.
