@@ -51,5 +51,17 @@ If on contrary only one match is found then we mark this gene as **Exact Match**
 
  For example when a nucleotide has a deletion this makes that the new protein changes when comparing with the "original". Because of the sequence it could make that the new protein is longer that the original, in that case we will name it **ALM**. In case that the new protein was shorter we add **ASM** prefix.
 
- As we comment before, Taranis output files that will be used for deeper investigation by the bio-informatics. These files are:
- -
+ As we comment before, Taranis output files, in tsv format, that will be used for deeper investigation by the bio-informatics. These files are:
+ - deletions.tsv
+ - inferred_alleles.tsv
+ - insertions.tsv
+ - matching_contigs.tsv
+ - paralog.tsv
+ - plot.tsv
+ - result.tsv
+ - result_for tree_diagram.tsv
+ - snp.tsv
+ - summary_result.tsv
+
+Detailed descriptions on these files are described in separated chapters.
+  
