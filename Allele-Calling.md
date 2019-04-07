@@ -41,4 +41,15 @@ If on contrary only one match is found then we mark this gene as **Exact Match**
 
  The number and the sequence is stored to check if for any other sample has the same sequence. If it is the same it will assigned the same number, if not the number will be stepped to show that they are not the same.
 
+ If the found length number does not match with any on the list, then it is considering that there is a insertion/deletion.
+
  In some situations we could get that the sequence matched is not the 100% identify and 100% alignment, because some nucleotides where not assemblies and they are at beginning or end the contig sample. We will mark then as **PLOT** . This can be happened because a bad quality of the samples.
+
+ At this point there are two possible options; the match found is shorter than the gene, because there are some deletions,( we will mark as **DELETE**) or on the contrary insertions in your sequence makes that length was longer, and called them **INSERT**.
+
+ We have extended the classification of DELETE/INSERT by checking the new protein that the sequence gene creates.
+
+ For example when a nucleotide has a deletion this makes that the new protein changes when comparing with the "original". Because of the sequence it could make that the new protein is longer that the original, in that case we will name it **ALM**. In case that the new protein was shorter we add **ASM** prefix.
+
+ As we comment before, Taranis output files that will be used for deeper investigation by the bio-informatics. These files are:
+ -
