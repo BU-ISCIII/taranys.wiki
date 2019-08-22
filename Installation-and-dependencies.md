@@ -7,6 +7,8 @@ By cloning the repository you will get all
 - Python > 3.5
 - NCBI Blast > 2.6 
 - Biopython > 1.72
+- bcbio-gff > 0.6.6
+- pandas> 0.25.0
 
 ```
 
