@@ -9,6 +9,8 @@ By cloning the repository you will get all
 - Biopython > 1.72
 - bcbio-gff > 0.6.6
 - pandas> 0.25.0
+- progressbar > 2.5
+- openpyxl > 2.6.3
 
 ```
 
